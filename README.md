@@ -207,5 +207,3 @@ dotnet run --project WinFormsApp/WinFormsApp.csproj
 - `PackageReference: System.IO.Ports 10.0.8`
 
 ---
-
-如果你要，我可以再幫你建立一份「開發者維護指南」（例如命名規範、提交策略、版本標籤策略、發版檢查清單），讓後續擴充更有一致性。
